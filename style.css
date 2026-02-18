@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  background: #fdfdfe;
+}
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.container {
+  width: 100%;
+  max-width: 580px;
+  text-align: center;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+.logo img {
+  width: 40px;
+  margin-bottom: 20px;
+}
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+p {
+  font-size: 14px;
+  color: #656265;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.card-subscribe {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  border-radius: 16px;
+  height: auto;
+  overflow: hidden;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+}
+.subscribe-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px;
+}
+input, button {
+  width: 100%;
+  padding: 14px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafc;
+  font-family: inherit;
+}
+button {
+  background: #4f46e5;
+  font-weight: 600;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+button:hover {
+  background: #4338ca;
+}
+input::placeholder {
+  color: #262626;
+  opacity: 0.8;
+}
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+.card-subscribe p {
+  font-size: 11px;
+  color: #555a64;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+  p {
+    font-size: 13px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.author-info {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  color: rgb(55, 65, 81);
+}
+
+.author-info a {
+  text-decoration: none;
+}
